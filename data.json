@@ -1,10 +1,10 @@
 {
   "lastUpdated": "2026-11-28",
-  "raisedAmount": 177.5,
+  "raisedAmount": 365,
   "fundraising": {
-    "totalRaised": 177.5,
-    "donated": 150,
-    "giftAid": 32.5,
+    "totalRaised": 365,
+    "donated": 300,
+    "giftAid": 70,
     "supporters": 4
   },
   "runs": [
