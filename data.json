@@ -3,9 +3,9 @@
   "raisedAmount": 365,
   "fundraising": {
     "totalRaised": 365,
-    "donated": 300,
-    "giftAid": 70,
-    "supporters": 4
+    "donated": null,
+    "giftAid": null,
+    "supporters": null
   },
   "runs": [
     {
@@ -182,6 +182,11 @@
       "date": "2026-11-22",
       "distanceM": 8658,
       "movingTimeS": 3641
+    },
+    {
+      "date": "2026-11-29",
+      "distanceM": 20804,
+      "movingTimeS": 9286
     }
   ]
 }
