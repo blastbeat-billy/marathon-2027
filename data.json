@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-04",
+  "lastUpdated": "2026-12-05",
   "raisedAmount": 377.5,
   "fundraising": {
     "totalRaised": 377.5,
@@ -192,6 +192,11 @@
       "date": "2026-12-04",
       "distanceM": 6079,
       "movingTimeS": 2899
+    },
+    {
+      "date": "2026-12-05",
+      "distanceM": 3357,
+      "movingTimeS": 1405
     }
   ]
 }
