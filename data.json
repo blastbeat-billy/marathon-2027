@@ -212,6 +212,11 @@
       "date": "2026-12-20",
       "distanceM": 51845,
       "movingTimeS": 27218
+    },
+    {
+      "date": "2026-12-26",
+      "distanceM": 9919,
+      "movingTimeS": 3783
     }
   ]
 }
